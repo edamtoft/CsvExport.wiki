@@ -3,10 +3,18 @@
 ```
 npm install csvexport --save
 ```
+```javascript
+import CsvExport from "csvexport";
+
+const exporter = CsvExport.create();
+```
 
 ## CDN
 ```html
 <script src="https://unpkg.com/csvexport@1.1.0/dist/CsvExport.js"></script>
+<script>
+const exporter = CsvExport.create();
+</script>
 ```
 
 # Usage
