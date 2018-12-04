@@ -11,7 +11,7 @@ const exporter = CsvExport.create();
 
 ## CDN
 ```html
-<script src="https://unpkg.com/csvexport/dist/CsvExport.js"></script>
+<script src="https://unpkg.com/csvexport"></script>
 <script>
 const exporter = CsvExport.create();
 </script>
